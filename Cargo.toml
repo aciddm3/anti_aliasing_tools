@@ -1,0 +1,11 @@
+[package]
+name = "anti_aliasing_tools"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+
+[features]
+default = []
+   
